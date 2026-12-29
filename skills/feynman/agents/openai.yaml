@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feynman"
+  short_description: "Teach a concept, find gaps, and try a new case"
+  default_prompt: "Use $feynman to help me explain a topic from memory."
