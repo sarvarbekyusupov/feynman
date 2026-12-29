@@ -4,7 +4,7 @@ A Codex skill for practicing explanations. You teach a curious beginner. The coa
 
 ## Try it
 
-Ask Codex to install the skill from [skills/feynman](https://github.com/sarvarbekyusupov/feynman/tree/main/skills/feynman) using `$skill-installer`. A private repository requires GitHub access. Start a new session after installation.
+Ask Codex to install the skill from [skills/feynman](https://github.com/sarvarbekyusupov/feynman/tree/main/skills/feynman) using `$skill-installer`. Start a new session after installation.
 
 ```text
 $feynman Talab elastikligini o‘zbekcha tushuntirib beraman.
@@ -34,3 +34,5 @@ A session ends with specific feedback and a review prompt you can paste into a l
 | [Lachner et al. (2022)](https://link.springer.com/article/10.1007/s10648-021-09643-4) discuss mixed replication results for explaining to an absent audience. | Check understanding on a new case before drawing conclusions. |
 
 These studies inform individual choices. The combined AI coaching protocol and its score have not been experimentally validated.
+
+[Explore all four agent skills · Barcha skilllar](https://github.com/sarvarbekyusupov/agent-skills)
